@@ -20,6 +20,7 @@ This repository contains an Arduino‑based temperature control prototype develo
 ## Credits  
 - Magnus Clark 
 - ZHD
+- Freddy G
 
 ## Notes
 This is a semi‑working prototype intended for demonstration and learning.  
